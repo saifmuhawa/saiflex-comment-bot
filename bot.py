@@ -38,6 +38,7 @@ RUN_KEY = os.environ.get("RUN_KEY", "")                     # protects /run
 # One rule per video:  keyword, keyword, ... => link   (rules separated by ";" or new lines).
 # Set RULES in Render > Environment to change them without touching the code.
 DEFAULT_RULES = """
+سهرة, سهره, sahra => https://sahrafilm.com/index.html
 sunrise on the reaping, sunrise, صن رايز, سن رايز, سنرايز => https://cinemana.site/search?q=Sunrise+on+the+Reaping
 hunger games, هنقر قيم, هنجر جيمز, هنقر جيمز, هنجر قيم => https://cinemana.site/search?q=the+hunger+games
 avengers, افنجر, افينجر, اڤنجر => https://cinemana.site/search?q=Avengers
