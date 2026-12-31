@@ -10,6 +10,8 @@ services:
         sync: false
       - key: RUN_KEY
         generateValue: true
+      - key: ADMIN_PASSWORD   # opens the control panel at /admin
+        sync: false
       - key: IG_USER_ID
         value: "17841424500830128"
       - key: KEYWORDS
